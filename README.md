@@ -2,6 +2,8 @@
   <img src="assets/framerec.png" alt="FrameRec app icon" width="128">
 </p>
 
+**Website:** [FrameRec.onrender.com](https://adhrit-framerec.onrender.com/)
+
 <h1 align="center">FrameRec</h1>
 <p align="center">A lightweight Windows screen recorder built with Electron.</p>
 

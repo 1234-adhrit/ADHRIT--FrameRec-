@@ -9,8 +9,8 @@ FrameRec records a display or a capturable app window, then saves the video dire
 
 ## Download FrameRec 1.0.0
 
-- [Windows installer](release/FrameRec-v1.0.0/FrameRec-1.0.0-Setup.exe)
-- [Portable executable](release/FrameRec-v1.0.0/FrameRec-1.0.0-Portable.exe) — run without installing
+- [Windows installer]([release/FrameRec-v1.0.0/FrameRec-1.0.0-Setup.exe](https://github.com/1234-adhrit/ADHRIT--FrameRec-/releases/download/v1.0.0/FrameRec-1.0.0-Setup.exe)
+- [Portable executable]([release/FrameRec-v1.0.0/FrameRec-1.0.0-Portable.exe](https://github.com/1234-adhrit/ADHRIT--FrameRec-/releases/download/v1.0.0/FrameRec-1.0.0-Portable.exe) — run without installing
 
 The installer offers a Start menu entry and desktop shortcut. FrameRec adds a tray icon when it launches and keeps running in the tray when its window is closed.
 

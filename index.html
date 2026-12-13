@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a13">
+  <meta name="description" content="FrameRec is a lightweight Windows screen recorder with smart performance settings, live stats, webcam overlay, and automatic local saving.">
+  <meta property="og:title" content="FrameRec — Record smoothly. Stay in the moment.">
+  <meta property="og:description" content="A lightweight Windows screen recorder built for clean captures and simple controls.">
+  <meta property="og:image" content="assets/framerec.png">
+  <title>FrameRec — Record smoothly. Stay in the moment.</title>
+  <link rel="icon" type="image/png" href="assets/framerec.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="FrameRec home">
+        <img src="assets/framerec.png" alt="" width="42" height="42">
+        <span>Frame<span class="brand-accent">Rec</span><small>WINDOWS SCREEN RECORDER</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#performance">Performance</a>
+        <a href="#how-it-works">How it works</a>
+        <a class="nav-download" href="#download">Get FrameRec <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-wrap">
+        <div class="hero-copy">
+          <div class="release-pill"><span class="pulse-dot"></span> FRAME RECORDER · WINDOWS · V1.0.0</div>
+          <h1>Record smoothly.<br><span class="gradient-text">Stay in the moment.</span></h1>
+          <p class="hero-description">A lightweight screen recorder that gets out of your way. Capture your game, app, or desktop with live performance stats and automatic local saving.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://github.com/1234-adhrit/ADHRIT--FrameRec-/releases/download/v1.0.0/FrameRec-1.0.0-Setup.exe">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+              <span><b>Download for Windows</b><small>Installer · x64</small></span>
+            </a>
+            <a class="button button-secondary" href="https://github.com/1234-adhrit/ADHRIT--FrameRec-/releases/download/v1.0.0/FrameRec-1.0.0-Portable.exe">
+              <span><b>Get portable app</b><small>No installation needed</small></span>
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="trust-row">
+            <span><i class="check-icon">✓</i> Saves on your PC</span>
+            <span><i class="check-icon">✓</i> Ready in a few clicks</span>
+            <span><i class="check-icon">✓</i> Runs from the tray</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of FrameRec recording a game with live stats">
+          <div class="visual-glow"></div>
+          <div class="float-chip chip-top"><span class="chip-dot chip-green"></span> RECORDING <b>00:41</b></div>
+          <div class="app-window">
+            <div class="app-titlebar">
+              <div class="mini-brand"><img src="assets/framerec.png" alt="" width="23" height="23"><b>FrameRec</b></div>
+              <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
+            </div>
+            <div class="mock-content">
+              <div class="mock-toolbar"><span>LIVE PREVIEW</span><span class="mock-live"><i></i> CAPTURING</span></div>
+              <div class="game-scene" aria-hidden="true">
+                <div class="scene-sun"></div>
+                <div class="scene-cloud cloud-one"></div><div class="scene-cloud cloud-two"></div>
+                <div class="scene-mountain mountain-back"></div><div class="scene-mountain mountain-front"></div>
+                <div class="scene-ground"></div>
+                <div class="scene-cube cube-one"></div><div class="scene-cube cube-two"></div><div class="scene-cube cube-three"></div>
+                <div class="webcam-bubble"><span class="webcam-head"></span><span class="webcam-body"></span></div>
+                <div class="scene-hud">WORLD 01 <span>FPS 30</span></div>
+              </div>
+              <div class="mock-controls"><span><i class="ready-dot"></i> Recording</span><span>1080p · 30 FPS · Balanced</span><b class="mock-stop"><i></i> Stop</b></div>
+            </div>
+          </div>
+          <div class="float-chip chip-bottom"><span class="chip-spark">✦</span> SMART PERFORMANCE <b>ON</b></div>
+          <div class="visual-caption">Illustrative preview of the recording controls.</div>
+        </div>
+      </section>
+
+      <div class="quick-strip section-wrap" aria-label="FrameRec highlights">
+        <div><strong>01</strong><span>Choose a display<br>or app window</span></div>
+        <div><strong>02</strong><span>Keep an eye on<br>performance</span></div>
+        <div><strong>03</strong><span>Save automatically<br>to your PC</span></div>
+        <div class="strip-mark"><span class="strip-line"></span> SIMPLE BY DESIGN</div>
+      </div>
+
+      <section class="features-section section-wrap" id="features">
+        <div class="section-heading">
+          <span class="eyebrow">EVERYTHING YOU NEED</span>
+          <h2>Less setup.<br><span class="muted-gradient">More recording.</span></h2>
+          <p>Thoughtful controls for the moments you want to keep.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-capture">
+            <div class="feature-icon purple-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></div>
+            <span class="feature-number">01 / CAPTURE</span>
+            <h3>Your screen, your choice.</h3>
+            <p>Record a display or pick a capturable app window. Keep the rest of your desktop out of the video.</p>
+            <div class="source-pills"><span>▣ Display</span><span>▢ App window</span></div>
+          </article>
+          <article class="feature-card feature-quality">
+            <div class="feature-icon blue-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V6m0 12h16M8 15V9m4 9V5m4 10V8m4 8v-4"/></svg></div>
+            <span class="feature-number">02 / QUALITY</span>
+            <h3>Find your smooth setting.</h3>
+            <p>Choose your resolution, frame rate, encoder, format, and quality. Smart Performance Detection recommends a starting point for your PC.</p>
+            <div class="quality-pills"><span>480p</span><span>720p</span><span class="pill-active">1080p</span><span>30 FPS</span></div>
+          </article>
+          <article class="feature-card feature-local">
+            <div class="feature-icon green-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg></div>
+            <span class="feature-number">03 / YOUR FILES</span>
+            <h3>Saved. Automatically.</h3>
+            <p>Pick a folder once, record, and stop. Your timestamped video is saved on your PC without another dialog.</p>
+            <div class="folder-chip"><span>▰</span> Videos / FrameRec Recording</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="performance-section" id="performance">
+        <div class="section-wrap performance-layout">
+          <div class="performance-copy">
+            <span class="eyebrow">KNOW WHAT’S HAPPENING</span>
+            <h2>Your game is running.<br><span class="gradient-text">So is your recording.</span></h2>
+            <p>Live stats help you see how the session is going. FrameRec minimizes to the tray while it records, so the monitor stays out of your capture.</p>
+            <a class="text-link" href="#how-it-works">See how recording works <span aria-hidden="true">→</span></a>
+            <div class="performance-note"><span>⌁</span><p>Hover the tray icon for a quick stats summary. Restore FrameRec to see the full panel.</p></div>
+          </div>
+          <div class="stats-window" aria-label="Example FrameRec live recording statistics">
+            <div class="stats-window-top"><div><span class="stats-live"><i></i> SAMPLE PANEL</span><b>Recording performance</b></div><span class="stats-menu">•••</span></div>
+            <div class="stats-grid">
+              <div class="stat-tile"><span>CPU USAGE</span><b>34<small>%</small></b><div class="stat-bar"><i style="width:34%"></i></div><em>Whole PC</em></div>
+              <div class="stat-tile"><span>RAM USAGE</span><b>62<small>%</small></b><div class="stat-bar"><i style="width:62%"></i></div><em>PC + FrameRec</em></div>
+              <div class="stat-tile"><span>GPU USAGE</span><b>51<small>%</small></b><div class="stat-bar"><i style="width:51%"></i></div><em>Peak engine</em></div>
+              <div class="stat-tile stat-tile-violet"><span>CAPTURE FPS</span><b>30</b><em>Incoming frames</em></div>
+              <div class="stat-tile stat-tile-wide"><span>RECORDING SIZE</span><b>428.6 <small>MB</small></b><em>Captured so far</em></div>
+            </div>
+            <div class="stats-footer"><span><i class="ready-dot"></i> Stats shown in the app</span><span>Example values</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="smart-section section-wrap">
+        <div class="smart-card">
+          <div class="smart-copy">
+            <span class="eyebrow">A BETTER STARTING POINT</span>
+            <h2>Let FrameRec find<br>your starting settings.</h2>
+            <p>Smart Performance Detection checks your CPU threads, memory, and graphics adapter, then recommends a practical resolution and frame rate. You can always fine-tune it yourself.</p>
+            <div class="smart-tags"><span><i>✓</i> Hardware-based</span><span><i>✓</i> 30 FPS on stronger profiles</span><span><i>✓</i> Manual control stays yours</span></div>
+          </div>
+          <div class="smart-visual" aria-label="Illustration of recommended recording settings">
+            <div class="smart-orbit orbit-one"></div><div class="smart-orbit orbit-two"></div>
+            <div class="smart-core"><img src="assets/framerec.png" alt="" width="62" height="62"><span>SMART<br>DETECTION</span></div>
+            <div class="smart-node node-cpu"><span>CPU</span><b>Ready</b></div>
+            <div class="smart-node node-ram"><span>RAM</span><b>Ready</b></div>
+            <div class="smart-node node-gpu"><span>GPU</span><b>Detected</b></div>
+            <div class="recommended-chip"><small>EXAMPLE PROFILE</small><b>1080p <i>·</i> 30 FPS</b><span>Balanced quality</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="extras-section section-wrap">
+        <div class="section-heading section-heading-center">
+          <span class="eyebrow">PERSONALIZE THE CAPTURE</span>
+          <h2>Your voice. Your face.<br><span class="muted-gradient">Your point of view.</span></h2>
+          <p>Turn on only what you need for each recording.</p>
+        </div>
+        <div class="extras-grid">
+          <article class="extra-card webcam-extra">
+            <div class="extra-illustration webcam-illustration"><div class="camera-screen"><div class="camera-person"><i></i><b></b></div><span class="resize-corner">↘</span></div><span class="move-hint">DRAG TO MOVE</span></div>
+            <div><span class="feature-number">CAMERA OVERLAY</span><h3>Place yourself in the frame.</h3><p>Preview your webcam, move it where it belongs, and resize it before recording starts.</p></div>
+          </article>
+          <article class="extra-card watermark-extra">
+            <div class="extra-illustration watermark-illustration"><div class="watermark-preview"><span>CAPTURE PREVIEW</span><b>30 FPS</b></div><span class="watermark-label">BURNED INTO VIDEO</span></div>
+            <div><span class="feature-number">OPTIONAL FPS WATERMARK</span><h3>Show the capture rate.</h3><p>Add a live FPS label to your video when you want viewers to see the recording frame rate.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="workflow-section" id="how-it-works">
+        <div class="section-wrap">
+          <div class="section-heading section-heading-center">
+            <span class="eyebrow">READY WHEN YOU ARE</span>
+            <h2>Three steps.<br><span class="muted-gradient">One clean recording.</span></h2>
+          </div>
+          <div class="workflow-grid">
+            <article><span class="step-count">01</span><div class="step-line"></div><h3>Choose</h3><p>Select a display or app window and set your audio, quality, and save folder.</p></article>
+            <article><span class="step-count">02</span><div class="step-line"></div><h3>Record</h3><p>Press Start. The three-second countdown gives you time to get into the moment.</p></article>
+            <article><span class="step-count">03</span><div class="step-line"></div><h3>Save</h3><p>Stop from the tray or with Ctrl+Shift+R. FrameRec saves the video automatically.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="download-section section-wrap" id="download">
+        <div class="download-panel">
+          <div class="download-halo"></div>
+          <div class="download-copy">
+            <span class="eyebrow">FRAME RECORDER · VERSION 1.0.0</span>
+            <h2>Your next great clip<br>starts with <span class="gradient-text">Record.</span></h2>
+            <p>Get FrameRec for Windows. Choose the guided installer or the portable app.</p>
+            <div class="download-meta"><span>Windows x64</span><i></i><span>MIT License</span><i></i><span>Local recordings</span></div>
+          </div>
+          <div class="download-options">
+            <a class="download-option option-featured" href="https://github.com/1234-adhrit/ADHRIT--FrameRec-/releases/download/v1.0.0/FrameRec-1.0.0-Setup.exe">
+              <span class="option-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg></span>
+              <span><small>RECOMMENDED</small><b>Windows installer</b><em>Set up FrameRec on this PC</em></span><strong aria-hidden="true">↗</strong>
+            </a>
+            <a class="download-option" href="https://github.com/1234-adhrit/ADHRIT--FrameRec-/releases/download/v1.0.0/FrameRec-1.0.0-Portable.exe">
+              <span class="option-icon option-icon-quiet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v6h5M10 14h6m-6 3h6"/></svg></span>
+              <span><small>NO INSTALL REQUIRED</small><b>Portable executable</b><em>Run FrameRec directly</em></span><strong aria-hidden="true">↗</strong>
+            </a>
+            <p class="download-footnote">Windows may show a SmartScreen warning because this release is unsigned.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section section-wrap">
+        <div class="faq-heading"><span class="eyebrow">A FEW QUICK ANSWERS</span><h2>Good to know.</h2></div>
+        <div class="faq-list">
+          <details><summary>Where do my recordings go?<span>+</span></summary><p>By default, FrameRec saves videos in your Windows Videos folder. Choose another folder in Settings and every recording will save there automatically.</p></details>
+          <details><summary>Can I record just one app?<span>+</span></summary><p>Yes. Open Settings and choose a capturable app window, or select a display to record everything visible on that screen.</p></details>
+          <details><summary>How do I stop a recording if FrameRec is minimized?<span>+</span></summary><p>Press Ctrl+Shift+R or open the FrameRec tray menu and choose Stop recording.</p></details>
+          <details><summary>Does FrameRec upload my video?<span>+</span></summary><p>No. FrameRec records and saves locally on your PC. The website links to GitHub only for downloading the app.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="brand footer-brand" href="#top"><img src="assets/framerec.png" alt="" width="34" height="34"><span>Frame<span class="brand-accent">Rec</span><small>MAKE THE MOMENT COUNT</small></span></a>
+      <p>Made for quick, clear recordings.<br><span>Your videos stay on your PC.</span></p>
+      <div class="footer-links"><a href="https://github.com/1234-adhrit/ADHRIT--FrameRec-" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/1234-adhrit/ADHRIT--FrameRec-/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a></div>
+      <small class="copyright">© <span id="year">2026</span> FrameRec</small>
+    </footer>
+  </div>
+</body>
+</html>

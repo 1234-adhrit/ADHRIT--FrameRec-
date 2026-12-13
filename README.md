@@ -2,10 +2,10 @@
   <img src="assets/framerec.png" alt="FrameRec app icon" width="128">
 </p>
 
-**Website:** [FrameRec.onrender.com](https://adhrit-framerec.onrender.com/)
-
 <h1 align="center">FrameRec</h1>
 <p align="center">A lightweight Windows screen recorder built with Electron.</p>
+
+**Website:** [FrameRec.onrender.com](https://adhrit-framerec.onrender.com/)
 
 FrameRec records a display or a capturable app window, then saves the video directly to your PC. It can capture system sound, a microphone, and a movable webcam overlay. Recordings are saved automatically when you stop.
 
